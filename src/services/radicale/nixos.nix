@@ -1,4 +1,4 @@
-{ config, ... }:
+{ ... }:
 
 {
   /*
@@ -20,24 +20,9 @@
       4. On Android: install DAVx5 (F-Droid), add account with the
          base URL https://calendar.home.phibkro.org and creds.
   */
-  services.radicale = {
-    enable = true;
-    settings = {
-      server.hosts = [ "0.0.0.0:5232" ];
-      auth = {
-        type = "htpasswd";
-        htpasswd_filename = "/var/lib/radicale/users";
-        htpasswd_encryption = "bcrypt";
-      };
-      storage.filesystem_folder = "/var/lib/radicale/collections";
-    };
-  };
+  imports = [ ./workload.nix ];
 
-  # Bootstrap an empty htpasswd file so the service starts on first run
-  # (operator runs `htpasswd -B -c` to seed the real entry — see header).
-  systemd.tmpfiles.rules = [
-    "f /var/lib/radicale/users 0640 radicale radicale - "
-  ];
+  services.radicale.settings.server.hosts = [ "0.0.0.0:5232" ];
 
   nori.harden.radicale = { };
 

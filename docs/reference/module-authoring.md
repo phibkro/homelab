@@ -330,6 +330,7 @@ shared profile.
 | **User core** | `src/profiles/home/core.nix` | Every interactive machine where nori is the operator | starship, Git, direnv, common CLI baseline |
 | **User session** | `src/profiles/home/desktop/hyprland-session.nix` | Homes that offer the shared Hyprland rice | Hyprland config, Waybar, Persona, Vicinae, session services |
 | **User capability** | `src/profiles/home/{desktop,creative,development}/` | Homes selecting a coherent reusable capability | communication, research, video, audio, development and agent tools |
+| **User application suite** | `src/profiles/home/suites/workstation.nix` | Workstation homes sharing applications across desktop sessions | productivity, communication, research, audio and video |
 | **Per-machine user** | `src/users/nori/{adelie,workstation}.nix` | One specific machine | host-specific package and Home Manager composition |
 
 Decision rules:
