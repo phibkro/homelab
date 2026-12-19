@@ -9,7 +9,8 @@
 {
   imports = [
     ../../profiles/home/pc.nix
-    ../../profiles/home/desktop
+    ../../profiles/home/desktop/hyprland-session.nix
+    ../../profiles/home/suites/workstation.nix
     ../../profiles/home/development/agentic-workstation.nix
     ./workstation.nix
   ];

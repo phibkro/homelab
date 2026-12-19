@@ -46,6 +46,8 @@ records the accepted old-to-new path mapping and its cleanup contract. The
 [three-host migration spec](specs/2026-09-20-three-host-service-migration.md)
 records the accepted 2026-09-20 cutover; current placement comes from inventory. The earlier
 [two-host spec](specs/2026-09-06-two-host-migration.md) is retained history.
+The [workstation and server migration preview](specs/2026-12-19-workstation-server-migration.md)
+proposes a KDE-first workstation and a headless NixOS server.
 Use the [OneTouch runbook](runbooks/onetouch-backup-cutover.md) when
 reconnecting the disk, changing transport, or collecting new recovery evidence.
 Use the [GitLab runbook](runbooks/gitlab-authority.md) to activate the Kwyne
